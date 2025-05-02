@@ -1,6 +1,6 @@
-# OpenContentHelper
+# Upendo.OpenContentHelper
 
-Welcome to the **OpenContentHelper** project!
+Welcome to the **Upendo.OpenContentHelper** project!
 
 This DNN extension provides a lightweight, zero-installation solution to dynamically inject `<meta>` and `<link>` tags into the `<head>` of a page using data defined in an OpenContent module.
 
@@ -17,7 +17,7 @@ This project is ideal for:
 In your DNN theme layout (e.g., `default.ascx`):
 
 ```asp
-<%@ Register TagPrefix="upendo" TagName="MetaInjector" Src="MetaInjector.ascx" %>
+<%@ Register TagPrefix="upendo" TagName="MetaInjector" Src="~/DesktopModules/Upendo.OpenContentHelper/View.ascx" %>
 <upendo:MetaInjector runat="server" />
 ```
 
@@ -26,27 +26,7 @@ This executes the logic that reads OpenContent data and injects tags.
 ### 2. Configure an OpenContent Module
 - Add an **OpenContent** module to any page where you want metadata managed
 - Set the module title to include the word `Meta` (e.g., `OC: Meta Data Manager`)
-- Ensure the content uses a schema with `MetaTags` and/or `LinkTags` arrays
-
-Example schema JSON:
-```json
-{
-  "MetaTags": [
-    {
-      "ID": "meta-description",
-      "Name": "description",
-      "Content": "Your page description here."
-    }
-  ],
-  "LinkTags": [
-    {
-      "ID": "link-canonical",
-      "Rel": "canonical",
-      "Href": "https://example.com/current-page"
-    }
-  ]
-}
-```
+- Begin adding tags using the editor.  
 
 ---
 
@@ -61,9 +41,9 @@ This helper uses the `MetaValidationHelper.cs` class to protect your site from i
 
 ---
 
-## 🧪 Testing & Debugging
-- Rejected inputs are logged using the DNN Event Log (as `HOST_ALERT`)
-- You can preview data by switching the OpenContent module to edit mode
+## 🧪 Testing & Debugging  
+- Rejected inputs are logged using the DNN Event Log (as `HOST_ALERT`)  
+- You can preview data by switching the page with the OpenContent module to edit mode  
 - No metadata will be injected if the module is missing or schema is empty
 
 ---
@@ -76,9 +56,9 @@ This helper uses the `MetaValidationHelper.cs` class to protect your site from i
 ---
 
 ## 📚 Related Topics
+- [DNN Community](https://dnncommunity.org)  
 - [DNN Skin Objects Documentation](https://docs.dnncommunity.org)
 - [OpenContent Documentation](https://opencontent.readme.io)
-- [DNN Event Logging](https://dnndocs.com/api/DotNetNuke.Services.Log.EventLog.html)
 
 ---
 
