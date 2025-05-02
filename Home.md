@@ -9,6 +9,19 @@ This project is ideal for:
 - Themers and integrators who need tag injection without writing new modules or hacking templates
 - Developers who want a safe, reusable method of injecting dynamic metadata
 
+---  
+
+## 🧠 What This Actually Does
+
+When combined with a properly configured OpenContent template:
+
+- The **OpenContent module** allows administrators and content editors to define structured `<meta>` and `<link>` tag data (such as for SEO, authorship, Open Graph, favicons, or canonical URLs).
+- The **Upendo.OpenContentHelper theme object** locates the relevant OpenContent module on the current page, extracts the stored tag data, validates it, and injects it into the page's `<head>` section server-side.
+- This allows metadata to be managed like regular content — without modifying theme files, core settings, or relying on client-side hacks.
+
+This approach keeps your site's metadata portable, maintainable, and content-managed — and is ideal for dynamic sites, marketing campaigns, or editor-driven optimization.
+
+
 ---
 
 ## 🚀 Getting Started
