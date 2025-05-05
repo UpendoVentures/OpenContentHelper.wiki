@@ -41,6 +41,8 @@ This executes the logic that reads OpenContent data and injects tags.
 - Set the module title to include the word `Meta` (e.g., `OC: Meta Data Manager`)
 - Begin adding tags using the editor.  
 
+DEMO VIDEO:  [How to Edit Page Meta Data in DNN](https://www.youtube.com/watch?v=8JtyEsgXiGo)  
+
 ---
 
 ## 🔒 Security & Validation
